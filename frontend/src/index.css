@@ -1,0 +1,47 @@
+:root {
+  --text: #4b5160;
+  --text-h: #12141a;
+  --bg: #f5f6f8;
+  --card-bg: #ffffff;
+  --border: #e2e4ea;
+  --grid-color: #e9ebef;
+  --sans: system-ui, "Segoe UI", Roboto, sans-serif;
+
+  font: 16px/145% var(--sans);
+  color-scheme: light dark;
+  color: var(--text);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text: #b7bcc7;
+    --text-h: #f3f4f6;
+    --bg: #14151a;
+    --card-bg: #1c1e26;
+    --border: #2c2f3a;
+    --grid-color: #2c2f3a;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+h1,
+h2,
+h3 {
+  color: var(--text-h);
+  font-weight: 600;
+  margin: 0;
+}
+
+p {
+  margin: 0;
+}

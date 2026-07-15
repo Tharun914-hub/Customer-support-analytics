@@ -1,0 +1,13 @@
+flask==3.0.3
+flask-cors==4.0.1
+pandas>=2.2.3
+numpy>=2.1.0
+scikit-learn>=1.5.2
+vaderSentiment==3.3.2
+torch>=2.5.0
+accelerate>=1.1.0
+transformers>=4.46.0
+datasets>=3.0.0
+langchain>=0.3.0
+langchain-anthropic>=0.2.0
+python-dotenv==1.0.1
